@@ -1,0 +1,5 @@
+{"id":"1","subject":"Invoice query","body":"Payment taken twice, refund please","label":"billing"}
+{"id":"2","subject":"Login error","body":"Password reset broken, error on login","label":"technical"}
+{"id":"3","subject":"Pricing","body":"Send a quote and demo for a trial","label":"sales"}
+{"id":"4","subject":"Hello","body":"Just checking in","label":"unknown"}
+{"id":"5","subject":"Complaint","body":"Unacceptable, escalate this complaint about an invoice charge","label":"complaint"}
